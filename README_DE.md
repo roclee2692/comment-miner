@@ -45,7 +45,7 @@ Chrome und Edge bieten zusätzlich eine Seitenleiste; Firefox nutzt Popup und ne
 - `/api/saved-config` hat derzeit keine Authentifizierung und CORS ist weit geöffnet. Render/Docker eignet sich für persönliche oder kontrollierte Netzwerke. Für öffentliche Bereitstellung sind Authentifizierung, Zugriffskontrolle und sichere Secret-Verwaltung erforderlich.
 - Es gibt keine eingebaute Mandantentrennung, Rechteverwaltung oder Audit-Protokollierung. Ein erfolgreicher Cloud-Deploy ist kein Nachweis für Produktionssicherheit.
 
-## Projektstruktur
+- Die mitgelieferte Browser-Erweiterung darf standardmäßig nur das lokale Backend unter `localhost:8000` / `127.0.0.1:8000` aufrufen. Ein Render-Deploy kann die Weboberfläche bereitstellen, aber die Erweiterung verbindet sich nicht automatisch mit dem Cloud-Dienst. Für Hosting der Erweiterung müssen Origin und Build ausdrücklich angepasst werden.\n\n## Projektstruktur
 
 Wichtige Einstiegspunkte sind `main.py` (CLI), `server.py` (FastAPI und SSE), `stage0_prefilter.py`, `stage1_llm_read.py`, `stage2_report.py`, `frontend/`, `extension/` und `extension-dist/`.
 
