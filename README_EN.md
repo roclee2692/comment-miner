@@ -177,3 +177,12 @@ comment-miner/
 [CC BY-NC 4.0](LICENSE) — Free for personal use, modification, and sharing. **Commercial use prohibited.**
 
 Made by **Raelon**
+
+
+## Data Scope and Deployment Boundaries
+
+- Stage 1 sends only rule-filtered comments to the reader model. Stage 2 reads `gems.md`; it does not prove that every comment was retained. A report summarizes the material that survived the pipeline and should not be treated as a complete comment-section transcript or independently verified citation set.
+- Quick / Deep reports use approximate input limits of 80,000 / 120,000 **characters**, not tokens. For an oversized `gems.md`, the writer keeps the beginning and end and omits the middle; if the result is still too long, it may hard-truncate the text. Inspect the logs, `gems.md`, and report to confirm the evidence scope.
+- Browser settings are written to local `.user_config.json`, which may contain API keys, a YouTube key, or Bilibili `SESSDATA`. Never commit that file or expose a default deployment to untrusted users.
+- `/api/saved-config` currently has no authentication, and the service enables permissive CORS. The Render / Docker setup is suitable for personal or controlled-network use; a public deployment needs authentication, access control, and proper secret management at the proxy or application layer.
+- The project does not provide multi-user isolation, authorization, or audit logging. A successful cloud deployment is not equivalent to a secure production service.
