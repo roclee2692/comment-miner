@@ -134,7 +134,7 @@ The repository includes `render.yaml` and `Dockerfile`, so it can be deployed to
 - If Auto Deploy is disabled, use **Manual Deploy → Deploy latest commit** in the Render dashboard.
 - For hosted deployments, configure model settings and keys as environment variables: `READER_PROVIDER`, `READER_MODEL`, `READER_BASE_URL`, `READER_API_KEY`, `THINKER_PROVIDER`, `THINKER_MODEL`, `THINKER_BASE_URL`, `THINKER_API_KEY`, `YOUTUBE_API_KEY`, and `BILIBILI_SESSDATA`.
 
-## Project Structure
+- The bundled browser extension is restricted to the local backend at `localhost:8000` / `127.0.0.1:8000`. A Render deployment can serve the Web UI, but the extension will not automatically connect to the cloud service. Hosting the extension requires an explicit origin change and rebuild.\n\n## Project Structure
 
 ```text
 comment-miner/
