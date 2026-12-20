@@ -134,7 +134,9 @@ python extension/build.py
 - 如果没有开启 Auto Deploy，可在 Render 控制台点击 **Manual Deploy → Deploy latest commit**。
 - 线上环境建议使用环境变量保存模型配置和 Key：`READER_PROVIDER`、`READER_MODEL`、`READER_BASE_URL`、`READER_API_KEY`、`THINKER_PROVIDER`、`THINKER_MODEL`、`THINKER_BASE_URL`、`THINKER_API_KEY`、`YOUTUBE_API_KEY`、`BILIBILI_SESSDATA`。
 
-- 随仓库提供的浏览器扩展默认只允许连接本机 `localhost:8000` / `127.0.0.1:8000`；Render 部署可使用 Web UI，但扩展不会自动连接云端服务。若要托管扩展，需单独调整允许的 origin 并重新构建。\n\n## 项目结构
+- 随仓库提供的浏览器扩展默认只允许连接本机 `localhost:8000` / `127.0.0.1:8000`；Render 部署可使用 Web UI，但扩展不会自动连接云端服务。若要托管扩展，需单独调整允许的 origin 并重新构建。
+
+## 项目结构
 
 ```text
 comment-miner/
